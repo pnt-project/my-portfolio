@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T00:36:15.395372+07:00",
+  "updatedAt": "2026-12-16T07:00:57.922945+07:00",
   "prices": {
-    "PTT": NaN,
-    "AOT": NaN,
-    "KBANK": NaN
+    "PTT": 37.5,
+    "AOT": 54.0,
+    "KBANK": 243.0
   },
   "benchmarks": {
     "^SET.BK": 1441.49,
-    "GC=F": 3726.8
+    "GC=F": 3716.8
   }
 }
